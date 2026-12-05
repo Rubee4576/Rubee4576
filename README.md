@@ -63,6 +63,13 @@ Check out my repositories:
   <img src="https://img.shields.io/badge/View_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
+
+<h3 align="center">🐍 Contribution Snake</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Rubee4576/Rubee4576/output/github-contribution-grid-snake.svg" />
+</p>
+
 ---
 
 <p align="center">
